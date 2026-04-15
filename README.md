@@ -1,15 +1,12 @@
----
- How to Run
+How to Run
 
-### 1. Install dependencies
-```bash
+## 1. Install dependencies
 py -m pip install selenium beautifulsoup4 pandas pymongo \
    streamlit scikit-learn plotly webdriver-manager \
    folium streamlit-folium
-```
 
-### 2. Run the pipeline in order
-```bash
+## 2. Run the pipeline in order
+
 # Step 1 - Scrape data from AirBnB
 py scraper.py
 
@@ -21,9 +18,7 @@ py mongo_upload.py
 
 # Step 4 - Launch the Streamlit app
 py -m streamlit run app.py
-```
 
----
 
 ##  Streamlit App Features
 -  Correlation matrix — price vs property features
